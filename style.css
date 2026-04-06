@@ -1,0 +1,39 @@
+body{
+    background-color: lightcyan;
+}
+@font-face {
+    font-family: Boldonse-Regular;
+    src: url(font/Boldonse-Regular.ttf);
+}
+h1{
+    color: lightskyblue;
+    font-style: oblique;
+    font-family: Boldonse-Regular;
+    
+}
+
+p{
+    color: rgb(133, 132, 132);
+    font-size: larger;
+    line-height: 25px;
+    text-transform: capitalize;
+}
+h2{
+  color: rgb(104, 186, 236);  
+  font-style: italic;
+  text-decoration: underline;
+}
+
+ul{
+    color: rgb(102, 99, 99);
+    font-size: smaller;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    font-size: large;
+    
+}
+
+
